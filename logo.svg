@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 52" width="230" height="52">
-  <rect x="4" y="6" width="40" height="28" rx="4" fill="#0f172a" stroke="#14b8a6" stroke-width="2.5" />
-  <path d="M12 16 L18 20 L12 24" fill="none" stroke="#2dd4bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <line x1="22" y1="24" x2="31" y2="24" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round" />
-  <rect x="20" y="34" width="8" height="6" fill="#94a3b8" />
-  <rect x="14" y="40" width="20" height="4" rx="2" fill="#14b8a6" />
-  <text x="54" y="33" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">August IT</text>
-</svg>
