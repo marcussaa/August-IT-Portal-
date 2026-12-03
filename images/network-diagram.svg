@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220">
+  <rect width="600" height="220" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2" />
+  <rect x="40" y="75" width="130" height="70" rx="8" fill="#0f172a" />
+  <text x="105" y="105" font-family="Arial, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">Core Firewall</text>
+  <text x="105" y="125" font-family="Arial, sans-serif" font-size="11" fill="#38bdf8" text-anchor="middle">VLAN Segmentation</text>
+
+  <line x1="170" y1="110" x2="235" y2="110" stroke="#0d9488" stroke-width="4" />
+
+  <rect x="235" y="75" width="130" height="70" rx="8" fill="#0d9488" />
+  <text x="300" y="105" font-family="Arial, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">EHR Main Server</text>
+  <text x="300" y="125" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">Encrypted Storage</text>
+
+  <line x1="365" y1="110" x2="430" y2="110" stroke="#0d9488" stroke-width="4" />
+
+  <rect x="430" y="75" width="130" height="70" rx="8" fill="#1e293b" />
+  <text x="495" y="105" font-family="Arial, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">Clinical Endpoints</text>
+  <text x="495" y="125" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">ER, ICU &amp; Pharmacy</text>
+</svg>
