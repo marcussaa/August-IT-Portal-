@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asset Monitor | August IT</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.svg" alt="August IT Computer Logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">IT Services</a></li>
+        <li><a href="equipment.html" class="active">Asset Monitor</a></li>
+        <li><a href="security.html">Security Lab</a></li>
+        <li><a href="ticket.html">Submit Ticket</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">Hardware Telemetry</span>
+      <h1>Live Clinical Hardware Monitor</h1>
+      <p>Filter hospital endpoints below. This list is dynamically generated from a JavaScript array using loops and conditional status checks.</p>
+    </section>
+
+    <label for="status-filter">Filter by Operational Status:</label>
+    <select id="status-filter" style="max-width: 280px; margin-bottom: 1.5rem;">
+      <option value="All">All Devices</option>
+      <option value="Online">Online Only</option>
+      <option value="Offline">Offline Only</option>
+      <option value="Maintenance">Maintenance Only</option>
+    </select>
+
+    <div id="device-container"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 August IT — Information Technology Operations</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

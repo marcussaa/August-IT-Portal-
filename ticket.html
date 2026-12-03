@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Ticket | August IT</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.svg" alt="August IT Computer Logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">IT Services</a></li>
+        <li><a href="equipment.html">Asset Monitor</a></li>
+        <li><a href="security.html">Security Lab</a></li>
+        <li><a href="ticket.html" class="active">Submit Ticket</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">Help Desk Intake</span>
+      <h1>Submit an IT Support Ticket</h1>
+      <p>Complete the form below to notify the on-call August IT technician team.</p>
+    </section>
+
+    <form id="support-form" novalidate>
+      <label for="staff-name">Staff Full Name:</label>
+      <input type="text" id="staff-name" name="staff-name" placeholder="e.g., Jordan Taylor, RN">
+
+      <label for="staff-email">Hospital Email Address:</label>
+      <input type="email" id="staff-email" name="staff-email" placeholder="jtaylor@augustit.org">
+
+      <label for="dept-select">Clinical Department:</label>
+      <select id="dept-select" name="dept-select">
+        <option value="Emergency">Emergency Room</option>
+        <option value="Pharmacy">Pharmacy</option>
+        <option value="Radiology">Radiology</option>
+        <option value="Surgery">Surgery</option>
+      </select>
+
+      <label for="issue-desc">Issue Description:</label>
+      <textarea id="issue-desc" name="issue-desc" rows="4" placeholder="Describe the hardware or software issue..."></textarea>
+
+      <button type="submit">Submit Support Request</button>
+      <div id="form-response" class="alert-box"></div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 August IT — Information Technology Operations</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

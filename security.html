@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Lab | August IT</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.svg" alt="August IT Computer Logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">IT Services</a></li>
+        <li><a href="equipment.html">Asset Monitor</a></li>
+        <li><a href="security.html" class="active">Security Lab</a></li>
+        <li><a href="ticket.html">Submit Ticket</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">AppSec Demonstration</span>
+      <h1>Cybersecurity Training &amp; Vulnerability Demonstration</h1>
+      <p>While the rest of the August IT portal safely renders output using <code>.textContent</code>, the module below intentionally demonstrates a <strong>DOM-based Cross-Site Scripting (XSS)</strong> vulnerability caused by unsafe use of <code>.innerHTML</code>.</p>
+    </section>
+
+    <section class="vulnerable-box">
+      <h2>Shift Handoff Notice Board (Intentional XSS Vulnerability)</h2>
+      <p>Enter a shift message below. Because JavaScript writes this input directly to <code>.innerHTML</code> without sanitization, HTML or script tags execute in the browser.</p>
+
+      <form id="xss-demo-form">
+        <label for="shift-note-input">Post Shift Note:</label>
+        <input type="text" id="shift-note-input" placeholder="Try: &lt;img src=x onerror=&quot;alert('XSS Triggered')&quot;&gt;">
+        <button type="submit">Post Note</button>
+      </form>
+
+      <div class="alert-box">
+        <strong>Latest Posted Note:</strong>
+        <div id="shift-note-output" style="margin-top: 0.5rem;">No notes posted yet.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 August IT — Information Technology Operations</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
+  
